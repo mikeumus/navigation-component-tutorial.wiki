@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/9390752/android-do-you-ever-have-to-add-fragments-to-the-manifest
